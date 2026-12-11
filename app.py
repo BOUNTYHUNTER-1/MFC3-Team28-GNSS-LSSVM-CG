@@ -23,7 +23,7 @@ st.set_page_config(
 # BLOCK 2: HEADER BANNER & METADATA STRIP
 # Displays project title, Team 28 details, Faculty Guide, and dataset summary.
 # ==============================================================================
-st.title("Adaptive QR-Based Least Squares for Single-Frequency Absolute Positioning via LS-SVM and Conjugate Gradient")
+st.title("Constrained SVMs and Conjugate-Gradient LS-SVM for Single-Frequency GNSS Absolute Positioning")
 st.caption(
     "22MAT220 Mathematics for Computing-III (Theme A: Optimization & Machine Learning)  |  "
     "Team 28: Kevin Crispin (BL.SC.U4AIE25129) & Rahul R (BL.SC.U4AIE25142)  |  "
